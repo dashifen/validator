@@ -4,24 +4,24 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "58858a03dcda8769aa7e33e11b30579f",
+    "content-hash": "73403fee5d0e5a768b871fecb8cddc42",
     "packages": [
         {
             "name": "dashifen/exception",
-            "version": "1.2.0",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/exception.git",
-                "reference": "e795e1d973e9f781eb3a8371b6299c852eef9bc1"
+                "reference": "f178eb27e09132bbd5d51b0ab980f08d7299ba71"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/exception/zipball/e795e1d973e9f781eb3a8371b6299c852eef9bc1",
-                "reference": "e795e1d973e9f781eb3a8371b6299c852eef9bc1",
+                "url": "https://api.github.com/repos/dashifen/exception/zipball/f178eb27e09132bbd5d51b0ab980f08d7299ba71",
+                "reference": "f178eb27e09132bbd5d51b0ab980f08d7299ba71",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.3"
+                "php": ">=8.5"
             },
             "type": "library",
             "autoload": {
@@ -44,80 +44,21 @@
             "description": "a base class for exceptions in Dashifen's other work",
             "support": {
                 "issues": "https://github.com/dashifen/exception/issues",
-                "source": "https://github.com/dashifen/exception/tree/1.2.0"
+                "source": "https://github.com/dashifen/exception/tree/2.0.0"
             },
-            "time": "2019-12-12T14:26:49+00:00"
-        },
-        {
-            "name": "fileeye/mimemap",
-            "version": "1.1.5",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/FileEye/MimeMap.git",
-                "reference": "9efaad84adce38f2ee49331b2bd684c83fd9aa3b"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/FileEye/MimeMap/zipball/9efaad84adce38f2ee49331b2bd684c83fd9aa3b",
-                "reference": "9efaad84adce38f2ee49331b2bd684c83fd9aa3b",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=5.4"
-            },
-            "require-dev": {
-                "phpunit/phpunit": "<10",
-                "sebastian/comparator": "*",
-                "sebastian/diff": "*",
-                "squizlabs/php_codesniffer": "*",
-                "symfony/console": "*",
-                "symfony/filesystem": "*",
-                "symfony/var-dumper": "*",
-                "symfony/yaml": "*"
-            },
-            "bin": [
-                "bin/fileeye-mimemap"
-            ],
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "FileEye\\MimeMap\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "LGPL-3.0-or-later"
-            ],
-            "description": "A PHP library to handle MIME Content-Type fields and their related file extensions.",
-            "homepage": "https://github.com/FileEye/MimeMap",
-            "keywords": [
-                "mime",
-                "mime-database",
-                "mime-parser",
-                "mime-type"
-            ],
-            "support": {
-                "issues": "https://github.com/FileEye/MimeMap/issues",
-                "source": "https://github.com/FileEye/MimeMap/tree/1.1.5"
-            },
-            "time": "2021-04-02T20:21:45+00:00"
+            "time": "2026-12-13T00:28:00+00:00",
+            "published-time": "2026-12-13T00:28:28+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=7.3",
-        "ext-fileinfo": "*"
+        "php": ">=8.4"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.1.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }
