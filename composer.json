@@ -21,12 +21,7 @@
     }
   },
   "require": {
-    "php": ">=7.3",
-    "ext-fileinfo": "*",
-    "dashifen/exception": "^1",
-    "fileeye/mimemap": "^1.1"
-  },
-  "suggest": {
-    "ext-fileinfo": "*"
+    "php": ">=8.4",
+    "dashifen/exception": "^2.0"
   }
 }
